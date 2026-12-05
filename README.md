@@ -3,9 +3,9 @@
 Libro de texto del módulo optativo **Fundamentos de la programación**, del ciclo de grado medio de
 **Sistemas Microinformáticos y Redes (SMR)**.
 
-**[Descargar el libro del alumno (PDF, 244 páginas)](Libro_alumno_Fundamentos_de_la_programacion_V02.02.pdf)**
+**[Descargar el libro del alumno (PDF, 244 páginas)](Libro_alumno_Fundamentos_de_la_programacion_V02.03.pdf)**
 
-Primera edición · versión V02.02 (diciembre de 2026)
+Primera edición · versión V02.03 (diciembre de 2026)
 
 ## De qué va
 
